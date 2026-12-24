@@ -1,9 +1,9 @@
 import os
 
 TEXT = (
-    "Off-centre [subject], hard window light, one worn foreground object, "
-    "background lost in shadow.\n"
-    "Detail: a chipped enamel mug."
+    "[subject] off-centre, eye level, hard window light from the left, "
+    "background in shadow.\n"
+    "Detail: a chipped enamel mug, still steaming."
 )
 
 
